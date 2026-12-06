@@ -57,7 +57,8 @@ Many food businesses end the day with fresh items that are still good today but 
 ---
 # Figma Links
 
-[🎨 Figma Prototype](https://www.figma.com/design/LwMbdRcinVab7L5J8EaCer/Final-Project?node-id=0-1&p=f&t=ebAZqCipcdu1nxcW-0)
+- [🎨 Figma Prototype](https://www.figma.com/design/LwMbdRcinVab7L5J8EaCer/Final-Project?node-id=0-1&p=f&t=ebAZqCipcdu1nxcW-0)
+- [🧠 FigJam Board](https://www.figma.com/board/fWwesVdTn8DP1XOWL4cFYT/Final-Prroject?node-id=0-1&t=IKT3eARHC62geuhq-0)
 
 ---
 
