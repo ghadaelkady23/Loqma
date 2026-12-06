@@ -55,6 +55,12 @@ Many food businesses end the day with fresh items that are still good today but 
 <img width="3720" height="2983" alt="App" src="https://github.com/user-attachments/assets/568e9449-54c2-4ee8-8811-09475341580a" />
 
 ---
+# Figma Links
+
+https://www.figma.com/design/LwMbdRcinVab7L5J8EaCer/Final-Project?node-id=0-1&p=f&t=ebAZqCipcdu1nxcW-0
+
+
+---
 
 ## 👤 User Personas
 
